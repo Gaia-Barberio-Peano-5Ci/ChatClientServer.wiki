@@ -1,4 +1,4 @@
-### CHAT UDP
+# CHAT UDP
 
 
 Questo progetto comprende la creazione di un'architettura client-server per sviluppare una chat in cui i messaggi vengono inviati a tutti gli host collegati a Echo Server. Esso è suddiviso in due cartelle: _Client e Server_. Per facilizzare l'utilizzo della chat a qualunque utente il client e il server usano una _GUI (Graphical User Interface)_ che è un tipo di interfaccia utente che consente l'interazione uomo-macchina in modo visuale utilizzando rappresentazioni grafiche.
@@ -6,7 +6,7 @@ Questo progetto comprende la creazione di un'architettura client-server per svil
 La struttura del client è diversa da quella del server, ma hanno alcuni aspetti comuni:
 
 _**1. UDP Socketing e Packeting**_
-I client hanno bisogno del server per comunicare tra loro, quindi hanno bisogno di un UDPSocket per connettersi e inviare messaggi. I messaggi scritti dall'utente vengono convertiti nel loro formato byte [] (array di byte) per essere inviati in un DatagramPacket. 
+I [client](https://github.com/Gaia-Barberio-Peano-5Ci/ChatClientServer/wiki/Client) hanno bisogno del server per comunicare tra loro, quindi hanno bisogno di un UDPSocket per connettersi e inviare messaggi. I messaggi scritti dall'utente vengono convertiti nel loro formato byte [] (array di byte) per essere inviati in un DatagramPacket. 
 
 Il server è il nucleo centrale di questa architettura. Esso trasmette un pacchetto a tutti i client collegati, dando a tutti la possibilità di prendere parte alla conversazione. È necessario un UDPSocket per ascoltare tutte le richieste che possono essere inviate. 
 
@@ -20,6 +20,7 @@ Per condividere tutti i dettagli necessari con altri client per identificare la 
 - Nome utente sorgente,
 - Tempo di invio (hh: mm),
 - Messaggio.
+
 Tutti sono separati da un separatore univoco statico ($ #) e poiché è lo stesso per ogni pacchetto, i client e i server possono usarlo per dividere quel buffer in 3 sottostringhe grazie a StringTokenizer.
 
 _**3. Multi-threading e GUI**_
