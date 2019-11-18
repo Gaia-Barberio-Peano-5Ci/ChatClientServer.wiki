@@ -4,7 +4,7 @@ La composizione della cartella Client è la seguente:
 
 - ClientChat: è la classe principale che esegue il progetto
 
-- GUI - Interfaccia utente grafica
+- GUI (Interfaccia utente grafica)
 
 - Client: contiene UDPSocket e il suo metodo per inviare e ricevere
 
