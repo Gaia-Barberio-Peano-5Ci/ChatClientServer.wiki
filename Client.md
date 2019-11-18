@@ -10,7 +10,9 @@ La composizione della cartella Client è la seguente:
 
 
 
-Un client utilizza un DatagramSocket in due modi:
+Un client utilizza un _**DatagramSocket**_ che è una tipologia di socket che utilizza una connessione basata sul protocollo UDP. Ciò significa che l’invio dei dati avviene mediante il trasferimento di piccoli datagrammi, senza garantire il corretto ordine d’arrivo e la correttezza dell’informazione. Il client e il server non instaurano una vera a propria connessione, ma il client comunica direttamente con il server, quando vuole. 
+
+Il DatagramSocket viene utilizzato in due modi:
 
 _**1. Per "parlare":**_ quando l'utente desidera inviare un messaggio, il pulsante che consente questa operazione è "Invia".
 Questo pulsante chiama un metodo che recupera semplicemente il messaggio scritto dall'utente nel campo di input e lo invia al server. 
