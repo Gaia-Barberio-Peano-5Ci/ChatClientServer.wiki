@@ -1,1 +1,32 @@
--
+# DESCRIZIONE CLIENT
+
+La composizione della cartella Client è la seguente:
+
+- ClientChat: è la classe principale che esegue il progetto
+
+- GUI - Interfaccia utente grafica
+
+- Client: contiene UDPSocket e il suo metodo per inviare e ricevere
+
+
+
+Un client utilizza un DatagramSocket in due modi:
+
+_**1. Per "parlare":**_ quando l'utente desidera inviare un messaggio, il pulsante che consente questa operazione è "Invia".
+Questo pulsante chiama un metodo che recupera semplicemente il messaggio scritto dall'utente nel campo di input e lo invia al server. 
+
+udp_socket.send (user_input.getText ());
+
+
+Il messaggio inviato è suddiviso in 3 parti:
+
+- NOME UTENTE CLIENT
+
+- INVIO TEMPO
+
+- MESSAGGIO DELL'UTENTE
+
+Queste parti sono separate da una sequenza univoca di due caratteri ($ #) utilizzata da StringTokenizer per recuperare nome utente, ora e messaggio. Questo è utile per il Server per riconoscere i vari messaggi inviati da un client. 
+
+_**2. Per "ascoltare":**_ non appena un client si connette a un server, inizierà ad attendere di ricevere messaggi dal server. Una volta ricevuto, il client lo farà
+udp_socket.recieve ();
