@@ -2,7 +2,9 @@
 
 
 Questo progetto comprende la creazione di un'architettura client-server per sviluppare una chat in cui i messaggi vengono inviati a tutti gli host collegati a Echo Server. 
+
 Esso è suddiviso in due cartelle: _Client e Server_. 
+
 Per facilizzare l'utilizzo della chat a qualunque utente il client e il server usano una _GUI (Graphical User Interface)_ che è un tipo di interfaccia utente che consente l'interazione uomo-macchina in modo visuale utilizzando rappresentazioni grafiche.
 
 La struttura del client è diversa da quella del server, ma hanno alcuni aspetti comuni:
