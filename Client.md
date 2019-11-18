@@ -29,4 +29,5 @@ Il messaggio inviato è suddiviso in 3 parti:
 Queste parti sono separate da una sequenza univoca di due caratteri ($ #) utilizzata da StringTokenizer per recuperare nome utente, ora e messaggio. Questo è utile per il Server per riconoscere i vari messaggi inviati da un client. 
 
 _**2. Per "ascoltare":**_ non appena un client si connette a un server, inizierà ad attendere di ricevere messaggi dal server. Una volta ricevuto, il client lo farà
-udp_socket.recieve ();
+
+`udp_socket.recieve ();`
