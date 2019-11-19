@@ -49,3 +49,15 @@ _**3 – Risposta del server**_
 
 Il _**server**_ manda al client un eventuale _**risposta.**_ La comunicazione è quindi, costituita da un _**loop che dura finchè ci sono dati da inviare**_ e, ovviamente, finchè gli host sono raggiungibili.
 
+
+# _**DATAGRAMPACKET**_
+
+Un DatagramPacket è un _**messaggio**_ che può essere inviato o ricevuto. Se invii più pacchetti, potrebbe arrivare in qualsiasi ordine. Inoltre, la consegna dei pacchetti non è garantita.
+
+
+***
+
+_**Costruttori comunemente usati della classe DatagramPacket**_
+
+- _**DatagramPacket (byte [] barr, int length):**_ crea un pacchetto di datagrammi. Questo costruttore viene utilizzato per ricevere i pacchetti.
+- _**DatagramPacket (byte [] barr, int length, InetAddress address, int port):**_ crea un pacchetto di datagrammi. Questo costruttore viene utilizzato per inviare i pacchetti.
