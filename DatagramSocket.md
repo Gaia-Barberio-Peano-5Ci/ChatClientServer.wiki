@@ -29,7 +29,7 @@ Normalmente i numeri di porta assegnati ai processi (non well-known) sono a disc
 
 # _**DATAGRAMSOCKET**_
 
-Sono basati su UDP, un protocollo a livello di trasporto che garantisce comunicazioni a bassa latenza (ideali per videochat, ad esempio), a discapito dell'affidabilità dei dati. Non esiste, infatti, controllo di flusso (ordinamento dei datagrammi e controllo degli errori).
+Sono basati su _**UDP**_, un protocollo a livello di trasporto che garantisce comunicazioni a bassa latenza (ideali per videochat, ad esempio), a discapito dell'affidabilità dei dati. Non esiste, infatti, controllo di flusso (ordinamento dei datagrammi e controllo degli errori).
 
 
 ![Inkedciiiaaao_LI](https://user-images.githubusercontent.com/56298575/69164270-f9a4a580-0aef-11ea-9fa0-5028ed84981b.jpg)
@@ -39,13 +39,13 @@ Dato che l'UDP non è un protocollo orientato alla connessione, non esiste la fa
 
 _**1 – Creazione dei socket**_
 
-Client e server creano i loro rispettivi socket, e il server lo pone in ascolto su una porta. Il socket del server non ha bisogno di una coda, in quanto i dati in entrata e in uscita non devono essere circoscritti all'interno di una connessione, quindi la comunicazione con diversi client si svolte sulla stessa interfaccia.
+Client e server creano i loro rispettivi _**socket**_, e il _**server**_ lo pone in _**ascolto**_ su una _**porta**_. Il socket del server non ha bisogno di una coda, in quanto i dati in entrata e in uscita non devono essere circoscritti all'interno di una connessione, quindi _**la comunicazione con diversi client si svolte sulla stessa interfaccia.**_
 
 _**2 – Invio dei dati**_
 
-Il client invia direttamente i datagrammi al server. 
+Il _**client**_ invia direttamente i datagrammi al server. 
 
 _**3 – Risposta del server**_
 
-Il server manda al client un eventuale risposta. La comunicazione è quindi, costituita da un loop che dura finchè ci sono dati da inviare e, ovviamente, finchè gli host sono raggiungibili.
+Il _**server**_ manda al client un eventuale _**risposta.**_ La comunicazione è quindi, costituita da un _**loop che dura finchè ci sono dati da inviare**_ e, ovviamente, finchè gli host sono raggiungibili.
 
