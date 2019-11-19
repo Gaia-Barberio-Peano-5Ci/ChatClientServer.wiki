@@ -14,9 +14,7 @@ Un client utilizza un _**DatagramSocket**_ che è una tipologia di socket che ut
 
 Il DatagramSocket viene utilizzato in due modi:
 
-_**1. Per "parlare":**_ quando l'utente desidera inviare un messaggio, il pulsante che consente questa operazione è "Invia".
-Questo pulsante chiama un metodo che recupera semplicemente il messaggio scritto dall'utente nel campo di input e lo invia al server. 
-
+_**1. Per "parlare":**_ quando l'utente desidera inviare un messaggio utilizza il pulsante "Invia". Il pulsante Invia chiama il metodo di invio del client che consente a DatagramSocket di inviare un DatagramPacket al socket specificato (indirizzo IP e porta). In altte parole, questo pulsante chiama un metodo che recupera semplicemente il messaggio scritto dall'utente nel campo di input e lo invia al server. 
 `udp_socket.send (user_input.getText ());`
 
 
@@ -30,6 +28,6 @@ Il messaggio inviato è suddiviso in 3 parti:
 
 Queste parti sono separate da una sequenza univoca di due caratteri ($ #) utilizzata da StringTokenizer per recuperare nome utente, ora e messaggio. Questo è utile per il Server per riconoscere i vari messaggi inviati da un client. 
 
-_**2. Per "ascoltare":**_ non appena un client si connette a un server, inizierà ad attendere di ricevere messaggi dal server. Una volta ricevuto, il client lo farà
+_**2. Per "ascoltare":**_ non appena un client si connetterà ad un server, inizierà ad attendere di ricevere messaggi dal server. Una volta ricevuto uno, il messaggio verrà visualizzato nella sezione di output.
 
 `udp_socket.recieve ();`
