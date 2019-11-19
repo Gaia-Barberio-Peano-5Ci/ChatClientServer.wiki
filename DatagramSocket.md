@@ -15,7 +15,7 @@ Per questo si usano le **_porte:_** dei numeri che identificano i processi in es
 Gli interlocutori, quindi, memorizzano **_indirizzo e porta_** della controparte, in un **_indirizzo socket_**, formato così:
 
 - _Indirizzo IP:_ 32 bit;
-- N_umero di porta:_ 16 bit.
+- _Numero di porta:_ 16 bit.
 
 I numeri di porta sono stati definiti dalla IANA (Internet Assigned Numbers Authority), e si dividono in:
 
