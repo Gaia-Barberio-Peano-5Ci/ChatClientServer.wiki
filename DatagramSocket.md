@@ -2,7 +2,9 @@
 
 Sono basati su UDP, un protocollo a livello di trasporto che garantisce comunicazioni a bassa latenza (ideali per videochat, ad esempio), a discapito dell'affidabilità dei dati. Non esiste, infatti, controllo di flusso (ordinamento dei datagrammi e controllo degli errori).
 
-fotoooooooooooooo
+
+![Inkedciiiaaao_LI](https://user-images.githubusercontent.com/56298575/69164270-f9a4a580-0aef-11ea-9fa0-5028ed84981b.jpg)
+
 
 Dato che l'UDP non è un protocollo orientato alla connessione, non esiste la fase di connessione, ma il client comunica direttamente con il server, quando vuole.
 
