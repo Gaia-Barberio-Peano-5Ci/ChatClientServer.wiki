@@ -57,7 +57,7 @@ Un DatagramPacket è un _**messaggio**_ che può essere inviato o ricevuto. Se i
 
 ***
 
-_**Costruttori comunemente usati della classe DatagramPacket**_
+_**Costruttori comunemente usati della classe DatagramPacket:**_
 
 - _**DatagramPacket (byte [] barr, int length):**_ crea un pacchetto di datagrammi. Questo costruttore viene utilizzato per ricevere i pacchetti.
 - _**DatagramPacket (byte [] barr, int length, InetAddress address, int port):**_ crea un pacchetto di datagrammi. Questo costruttore viene utilizzato per inviare i pacchetti.
