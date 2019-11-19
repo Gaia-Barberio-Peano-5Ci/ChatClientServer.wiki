@@ -1,10 +1,31 @@
 # _**SOCKET**_
 
-Un socket è un oggetto software che permette l'invio e la ricezione di dati, tra host remoti (tramite una rete) o tra processi locali (Inter-Process Communication).
-Più precisamente, il concetto di socket si basa sul modello Input/Output su file di Unix, quindi sulle operazioni di open, read, write e close; l'utilizzo, infatti, avviene secondo le stesse modalità, aggiungendo i parametri utili alla comunicazione, quali indirizzi, numeri di porta e protocolli.
+Un socket è un _oggetto softwar_e che _permette l'invio e la ricezione di dati, tra host remoti_ (tramite una rete) o tra processi locali (Inter-Process Communication).
+Più precisamente, il concetto di socket si basa sul modello Input/Output su file di Unix, quindi sulle operazioni di _open, read, write e close_; l'utilizzo, infatti, avviene secondo le stesse modalità, aggiungendo i parametri utili alla comunicazione, quali _indirizzi, numeri di porta e protocolli._
 
-Socket locali e remoti in comunicazione formano una coppia (pair), composta da indirizzo e porta di client e server; tra di loro c'è una connessione logica.
-Solitamente i sistemi operativi forniscono delle API per permettere alle applicazioni di controllare e utilizzare i socket di rete. Inoltre,la funzione dei socket è quella di indirizzamento dei processi.
+Socket locali e remoti in comunicazione formano una _coppia_ (pair), composta da _indirizzo e porta_ di client e server; tra di loro c'è una connessione logica.
+Solitamente i sistemi operativi forniscono delle API per permettere alle applicazioni di controllare e utilizzare i socket di rete. Inoltre,la funzione dei socket è quella di _indirizzamento dei processi._
+
+
+# _**FORMATO DI UN SOCKET ADDRESS**_
+
+Dato che sui sistemi interlocutori possono esserci molti processi, bisogna avere un modo per _indirizzare_ precisamente il processo con cui si sta dialogando.
+Per questo si usano le _porte:_ dei numeri che identificano i processi in esecuzione.
+
+Gli interlocutori, quindi, memorizzano _indirizzo e porta_ della controparte, in un _indirizzo socket_, formato così:
+
+- Indirizzo IP: 32 bit;
+- Numero di porta: 16 bit.
+
+I numeri di porta sono stati definiti dalla IANA (Internet Assigned Numbers Authority), e si dividono in:
+
+- Well-known (riservate a protocolli specifici): 20, 23, 25, 80, 110,…
+- Non usate: 0
+- Riservate per processi well-known: 1-255
+- Riservate per altri processi: 256-1023
+- Altre applicazioni: 1024-65535
+
+Normalmente i numeri di porta assegnati ai processi (non well-known) sono a discrezione del sistema operativo. Si dice che il sistema operativo assegna delle porte _effimere_.
 
 # _**DATAGRAMSOCKET**_
 
@@ -22,7 +43,7 @@ Client e server creano i loro rispettivi socket, e il server lo pone in ascolto 
 
 _**2 – Invio dei dati**_
 
-Il client invia direttamente i datagrammi al server. Da notare che possiamo avere due numeri di porta diversi, perchè una potrebbe essere dedicata solo al traffico in uscita, l'altra solo in entrata; questo dipende dalla configurazione dell'host. In sostanza, non è detto che la porta locale del client coincida con quella remota del server.
+Il client invia direttamente i datagrammi al server. 
 
 _**3 – Risposta del server**_
 
