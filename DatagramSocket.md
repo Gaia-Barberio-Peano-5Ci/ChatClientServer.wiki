@@ -1,21 +1,21 @@
 # _**SOCKET**_
 
-Un socket è un _oggetto softwar_e che _permette l'invio e la ricezione di dati, tra host remoti_ (tramite una rete) o tra processi locali (Inter-Process Communication).
-Più precisamente, il concetto di socket si basa sul modello Input/Output su file di Unix, quindi sulle operazioni di _open, read, write e close_; l'utilizzo, infatti, avviene secondo le stesse modalità, aggiungendo i parametri utili alla comunicazione, quali _indirizzi, numeri di porta e protocolli._
+Un socket è un **_oggetto software_ ** che **_permette l'invio e la ricezione di dati, tra host remoti_ **(tramite una rete) o tra processi locali (Inter-Process Communication).
+Più precisamente, il concetto di socket si basa sul modello Input/Output su file di Unix, quindi sulle operazioni di **_open, read, write e close_**; l'utilizzo, infatti, avviene secondo le stesse modalità, aggiungendo i parametri utili alla comunicazione, quali **_indirizzi, numeri di porta e protocolli._**
 
-Socket locali e remoti in comunicazione formano una _coppia_ (pair), composta da _indirizzo e porta_ di client e server; tra di loro c'è una connessione logica.
-Solitamente i sistemi operativi forniscono delle API per permettere alle applicazioni di controllare e utilizzare i socket di rete. Inoltre,la funzione dei socket è quella di _indirizzamento dei processi._
+Socket locali e remoti in comunicazione formano una **_coppia_** (pair), composta da **_indirizzo e porta_** di client e server; tra di loro c'è una connessione logica.
+Solitamente i sistemi operativi forniscono delle API per permettere alle applicazioni di controllare e utilizzare i socket di rete. Inoltre,la funzione dei socket è quella di **_indirizzamento dei processi._**
 
 
 # _**FORMATO DI UN SOCKET ADDRESS**_
 
-Dato che sui sistemi interlocutori possono esserci molti processi, bisogna avere un modo per _indirizzare_ precisamente il processo con cui si sta dialogando.
-Per questo si usano le _porte:_ dei numeri che identificano i processi in esecuzione.
+Dato che sui sistemi interlocutori possono esserci molti processi, bisogna avere un modo per **_indirizzare_** precisamente il processo con cui si sta dialogando.
+Per questo si usano le **_porte:_** dei numeri che identificano i processi in esecuzione.
 
-Gli interlocutori, quindi, memorizzano _indirizzo e porta_ della controparte, in un _indirizzo socket_, formato così:
+Gli interlocutori, quindi, memorizzano **_indirizzo e porta_** della controparte, in un **_indirizzo socket_**, formato così:
 
-- Indirizzo IP: 32 bit;
-- Numero di porta: 16 bit.
+- _Indirizzo IP:_ 32 bit;
+- N_umero di porta:_ 16 bit.
 
 I numeri di porta sono stati definiti dalla IANA (Internet Assigned Numbers Authority), e si dividono in:
 
