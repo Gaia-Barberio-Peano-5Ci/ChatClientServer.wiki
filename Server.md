@@ -3,7 +3,7 @@
 La composizione della cartella Server è la seguente:
 
 - ServerChat: contiene il metodo principale
-- GUI (GraphicalUser Interface)
+- [GUI](https://github.com/Gaia-Barberio-Peano-5Ci/ChatClientServer/wiki/GUI) (GraphicalUser Interface)
 - ServerSocket: contiene tutti i metodi e la gestione delle eccezioni
 
 
