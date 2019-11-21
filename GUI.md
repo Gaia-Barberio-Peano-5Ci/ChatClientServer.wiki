@@ -4,5 +4,5 @@ Quando si dota un programma di una GUI cambia completamente il ciclo di vita del
 Quindi un’applicazione che fa uso di GUI, una volta lanciata, rimane in attesa dell’input dell’utente e termina solo in base a un determinato input.
 
 # Abstract Window Toolkit (AWT)
-AWT è una libreria per creare interfacce grafiche utente chesfruttano componenti dipendenti dal sistema operativo, e ciò
-significa che eseguendo la stessa applicazione grafica su sistemi operativi differenti, lo stile dei componenti grafici (“Look & Feel”)sarà imposto dal sistema operativo.
+AWT è una libreria per creare interfacce grafiche utente che sfruttano componenti dipendenti dal sistema operativo, e ciò
+significa che eseguendo la stessa applicazione grafica su sistemi operativi differenti, lo stile dei componenti grafici (“Look & Feel”) sarà imposto dal sistema operativo.
