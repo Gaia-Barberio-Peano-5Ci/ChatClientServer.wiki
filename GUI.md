@@ -1,1 +1,8 @@
-.
+# GUI (Graphical User Interface)
+
+Quando si dota un programma di una GUI cambia completamente il ciclo di vita del programma, infatti  una volta che viene visualizzata una GUI, la JVM fa partire un nuovo thread che si chiama _**“AWT thread”**_, mantiene sullo schermo la GUI stessa, cattura eventuali eventi su di essa.
+Quindi un’applicazione che fa uso di GUI, una volta lanciata, rimane in attesa dell’input dell’utente e termina solo in base a un determinato input.
+
+# Abstract Window Toolkit (AWT)
+AWT è una libreria per creare interfacce grafiche utente chesfruttano componenti dipendenti dal sistema operativo, e ciò
+significa che eseguendo la stessa applicazione grafica su sistemi operativi differenti, lo stile dei componenti grafici (“Look & Feel”)sarà imposto dal sistema operativo.
