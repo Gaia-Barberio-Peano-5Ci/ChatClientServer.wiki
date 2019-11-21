@@ -6,3 +6,5 @@ Quindi un’applicazione che fa uso di GUI, una volta lanciata, rimane in attesa
 # Abstract Window Toolkit (AWT)
 AWT è una libreria per creare interfacce grafiche utente che sfruttano componenti dipendenti dal sistema operativo, e ciò
 significa che eseguendo la stessa applicazione grafica su sistemi operativi differenti, lo stile dei componenti grafici (“Look & Feel”) sarà imposto dal sistema operativo.
+
+![Immagine](https://user-images.githubusercontent.com/56298575/69331515-32aa5a80-0c55-11ea-8cd5-f0451b63ced5.png)
