@@ -8,7 +8,7 @@ La composizione della cartella ChatClient è la seguente:
 
 - Inviare: contiene UDPSocket e il suo metodo per inviare i pacchetti
 
-- Ricevere:contiene UDPSocket e il suo metodo per ricevere i pacchetti
+- Ricevere: contiene UDPSocket e il suo metodo per ricevere i pacchetti
 
 
 
