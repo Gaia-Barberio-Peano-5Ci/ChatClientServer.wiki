@@ -1,7 +1,7 @@
 # _CHAT UDP_
 
 
-Questo progetto comprende la creazione di un'architettura client-server per sviluppare una chat UDP in cui i messaggi vengono inviati a tutti gli host collegati a Echo Server. 
+Questo progetto comprende la creazione di un'architettura client-server per sviluppare una chat [UDP](https://github.com/Gaia-Barberio-Peano-5Ci/ChatClientServer/wiki/UDP) in cui i messaggi vengono inviati a tutti gli host collegati a Echo Server. 
 
 Esso è suddiviso in due cartelle: _ChatClient e ChatServer_. 
 
