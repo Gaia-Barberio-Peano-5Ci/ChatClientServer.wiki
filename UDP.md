@@ -1,7 +1,7 @@
 Lo _**User Datagram Protocol (UDP)**_  è un protocollo di livello di trasporto a pacchetto, usato di solito in combinazione con il protocollo di livello di rete IP.
 
 
-_# Funzionamento_
+# _Funzionamento_
 
 A differenza del TCP, l'UDP è un protocollo di tipo connectionless, inoltre non gestisce il riordinamento dei pacchetti né la ritrasmissione di quelli persi, ed è perciò generalmente considerato di minore affidabilità. In compenso è molto rapido  ed efficiente per le applicazioni "leggere" o time-sensitive. 
 
