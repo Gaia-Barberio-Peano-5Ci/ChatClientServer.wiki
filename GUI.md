@@ -1,10 +1,7 @@
 # _GUI (Graphical User Interface)_
 
-Quando si dota un programma di una GUI cambia completamente il ciclo di vita del programma, infatti  una volta che viene visualizzata una GUI, la JVM fa partire un nuovo thread che si chiama _**“AWT thread”**_, mantiene sullo schermo la GUI stessa, cattura eventuali eventi su di essa.
-Quindi un’applicazione che fa uso di GUI, una volta lanciata, rimane in attesa dell’input dell’utente e termina solo in base a un determinato input.
+Quando si dota un programma di una GUI cambia completamente il ciclo di vita del programma.
 
-# _Abstract Window Toolkit (AWT)_
-AWT è una libreria per creare interfacce grafiche utente che sfruttano componenti dipendenti dal sistema operativo, e ciò
-significa che eseguendo la stessa applicazione grafica su sistemi operativi differenti, lo stile dei componenti grafici (“Look & Feel”) sarà imposto dal sistema operativo.
+_**Swing**_ è un framework per Java, appartenente alle Java Foundation Classes (JFC) e orientato allo sviluppo di interfacce grafiche. Parte delle classi del framework Swing sono implementazioni di widget (oggetti grafici) come caselle di testo, pulsanti, pannelli e tabelle.
 
-![Immagine](https://user-images.githubusercontent.com/56298575/69331515-32aa5a80-0c55-11ea-8cd5-f0451b63ced5.png)
+La libreria Swing viene utilizzata come libreria ufficiale per la realizzazione di interfacce grafiche in Java. È un'estensione del precedente Abstract Window Toolkit. La differenza principale tra i due è che i componenti Swing sono scritti completamente in codice Java.
