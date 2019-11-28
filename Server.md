@@ -14,3 +14,12 @@ Il server è in grado di ascoltare nella porta UDP-Echo specifica, assegnata a 7
 
 
 Il server è in grado di inviare messaggi, grazie a [DatagramPacket](https://github.com/Gaia-Barberio-Peano-5Ci/ChatClientServer/wiki/Socket,-DatagramSocket-&-DatagramPacket.). In effetti, tali pacchetti possono memorizzare il socket di ricezione (IP e porta). Pertanto, DatagramSocket sa dove inoltrare quel pacchetto. 
+
+
+Con `DatagramSocket nomeSocket = new DatagramSocket(numeroPorta)` si crea un socket in ascolto sulla porta indicata.
+
+Inoltre `DatagramPacket nomeDatagramPacket = new DatagramPacket(buffer, buffer.length)` crea un pacchetto con i buffer che abbiamo precedentemente creato utilizzando il codice `byte[] buffer = new byte[1024]`.
+
+Per ricevere il pacchetto in arrivo dal client si utilizza `server.receive(nomeDatagramPacket)`.
+
+I comandi `nomeDatagrampacket.getAddress()` e `nomeDatagrampacket.getPort()` permettono di risalire all'indirizzo IP e alla porta con i quali il pacchetto è stato inviato, quindi permettono di scoprire il mittente del messaggio in arrivo.
