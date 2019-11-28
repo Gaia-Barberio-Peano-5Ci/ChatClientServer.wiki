@@ -11,6 +11,8 @@ La composizione della cartella ChatClient è la seguente:
 - Ricevere: contiene UDPSocket e il suo metodo per ricevere i pacchetti
 
 
+***
+
 
 Un client utilizza un [DatagramSocket](https://github.com/Gaia-Barberio-Peano-5Ci/ChatClientServer/wiki/Socket,-DatagramSocket-&-DatagramPacket.) che è una tipologia di socket che utilizza una connessione basata sul protocollo UDP. Ciò significa che l’invio dei dati avviene mediante il trasferimento di piccoli datagrammi, senza garantire il corretto ordine d’arrivo e la correttezza dell’informazione. Il client e il server non instaurano una vera a propria connessione, ma il client comunica direttamente con il server, quando vuole. 
 
@@ -26,6 +28,9 @@ _**1. Per "parlare":**_ quando l'utente desidera inviare un messaggio utilizza i
 _**2. Per "ascoltare":**_ non appena un client si connetterà ad un server, inizierà ad attendere di ricevere messaggi dal server. Una volta ricevuto uno, il messaggio verrà visualizzato nella sezione di output.
 
 `udp_socket.recieve ();`
+
+
+***
 
 Con `DatagramPacket sendpack = new DatagramPacket(buffer, buffer.length, InetAddress.getLoopbackAddress() , numeroPorta); `si crea un datagram packet che invia il pacchetto con il buffer che abbiamo precedentemente creato utilizzando il codice  e nel buffer si inseriscono i dati da inviare con i comandi:
 
