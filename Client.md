@@ -22,12 +22,12 @@ Il DatagramSocket viene utilizzato in due modi:
 
 _**1. Per "parlare":**_ quando l'utente desidera inviare un messaggio utilizza il pulsante "Invia". Il pulsante Invia chiama il metodo di invio del client che consente a DatagramSocket di inviare un DatagramPacket al socket specificato (indirizzo IP e porta). In altre parole, questo pulsante chiama un metodo che recupera semplicemente il messaggio scritto dall'utente nel campo di input e lo invia al server. 
 
-`udp_socket.send (user_input.getText ());`
+
 
 
 _**2. Per "ascoltare":**_ non appena un client si connetterà ad un server, inizierà ad attendere di ricevere messaggi dal server. Una volta ricevuto uno, il messaggio verrà visualizzato nella sezione di output.
 
-`udp_socket.recieve ();`
+
 
 
 ***
